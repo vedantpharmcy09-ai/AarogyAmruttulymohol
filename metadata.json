@@ -1,0 +1,7 @@
+{
+  "name": "आरोग्य अमृततुल्य चहा - मोहोळ",
+  "description": "A traditional and healthy Marathi tea shop website for 'Arogya Amruttulya Chaha' located in Mohol, featuring their menu, location, and a special AI tea recommender.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
